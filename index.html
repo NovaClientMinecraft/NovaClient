@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>NovaClient — Sakura Minecraft Launcher &amp; 100+ Modules</title>
 <meta name="description" content="NovaClient is a free sakura-themed Minecraft launcher with 100+ modules, a visual HUD editor and modpack support. Download for Windows.">
-<link rel="canonical" href="https://novaclient.com/">
+<link rel="canonical" href="https://novaclient.js.org/">
 <meta name="theme-color" content="#0b0d12">
 <!-- GitHub Pages cannot set response headers, so the CSP is also declared here as defence-in-depth (the _headers file covers Cloudflare/Netlify deploys). -->
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VGvWhtDqOW0huKXwn3V1jyRJbzag48+//sZdJUcwnno='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
@@ -13,12 +13,12 @@
 <meta property="og:site_name" content="NovaClient">
 <meta property="og:title" content="NovaClient — Your world, in full bloom">
 <meta property="og:description" content="Free sakura-themed Minecraft launcher: 100+ modules, visual HUD editor, modpacks and a Frost-style in-game menu.">
-<meta property="og:url" content="https://novaclient.com/">
-<meta property="og:image" content="https://novaclient.com/assets/home.png">
+<meta property="og:url" content="https://novaclient.js.org/">
+<meta property="og:image" content="https://novaclient.js.org/assets/home.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="NovaClient — Your world, in full bloom">
 <meta name="twitter:description" content="Free sakura-themed Minecraft launcher with 100+ modules, a visual HUD editor and modpack support.">
-<meta name="twitter:image" content="https://novaclient.com/assets/home.png">
+<meta name="twitter:image" content="https://novaclient.js.org/assets/home.png">
 <link rel="icon" href="assets/nova.ico">
 <link rel="stylesheet" href="assets/css/styles.css">
 <script type="application/ld+json">
@@ -27,28 +27,28 @@
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": "https://novaclient.com/#website",
-      "url": "https://novaclient.com/",
+      "@id": "https://novaclient.js.org/#website",
+      "url": "https://novaclient.js.org/",
       "name": "NovaClient",
       "description": "Free sakura-themed Minecraft launcher with 100+ modules, a visual HUD editor and modpack support.",
-      "publisher": { "@id": "https://novaclient.com/#org" }
+      "publisher": { "@id": "https://novaclient.js.org/#org" }
     },
     {
       "@type": "Organization",
-      "@id": "https://novaclient.com/#org",
+      "@id": "https://novaclient.js.org/#org",
       "name": "NovaClient",
-      "url": "https://novaclient.com/",
-      "logo": "https://novaclient.com/assets/nova.png"
+      "url": "https://novaclient.js.org/",
+      "logo": "https://novaclient.js.org/assets/nova.png"
     },
     {
       "@type": "SoftwareApplication",
       "name": "NovaClient Launcher",
-      "url": "https://novaclient.com/",
+      "url": "https://novaclient.js.org/",
       "applicationCategory": "GameApplication",
       "operatingSystem": "Windows 10, Windows 11",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-      "downloadUrl": "https://novaclient.com/downloads/NovaClient.zip",
-      "publisher": { "@id": "https://novaclient.com/#org" }
+      "downloadUrl": "https://novaclient.js.org/https://github.com/NovaClientMinecraft/NovaClient/releases/download/v1.0.0/NovaClient.exe",
+      "publisher": { "@id": "https://novaclient.js.org/#org" }
     },
     {
       "@type": "FAQPage",
@@ -91,7 +91,7 @@
       <a href="#gallery">Screenshots</a>
       <a href="#modules">Modules</a>
       <a href="#install">Install</a>
-      <a class="btn small" href="downloads/NovaClient.zip" download>Download</a>
+      <a class="btn small" href="https://github.com/NovaClientMinecraft/NovaClient/releases/download/v1.0.0/NovaClient.exe" download>Download</a>
     </nav>
   </div>
 </header>
@@ -109,10 +109,10 @@
         one-click modpacks and a Frost-style in-game menu — all client-side, all yours.
       </p>
       <div class="actions">
-        <a class="btn" href="downloads/NovaClient.zip" download>⤓&nbsp; Download for Windows (.zip)</a>
+        <a class="btn" href="https://github.com/NovaClientMinecraft/NovaClient/releases/download/v1.0.0/NovaClient.exe" download>⤓&nbsp; Download for Windows</a>
         <a class="btn ghost" href="downloads/novaclient-0.1.0.jar" download>Just the 26.3 mod (.jar)</a>
       </div>
-      <p class="fineprint">Extract the zip anywhere, then run `NovaClient.exe` · Windows 10/11 · Java bundled in</p>
+      <p class="fineprint">Single file â€” download and run · Windows 10/11 · Java bundled in</p>
 
       <div class="shot-wrap" id="shotWrap">
         <div class="chip c1"><b>100+</b> modules</div>
@@ -224,7 +224,7 @@
         <div class="step reveal" data-n="01">
           <div class="num">STEP 01</div>
           <h3>Download &amp; extract</h3>
-          <p>Grab <b>NovaClient.zip</b> below (~60 MB), extract it anywhere, and run <b>NovaClient.exe</b> inside. Windows may show a SmartScreen prompt because it's unsigned — choose <i>More info → Run anyway</i>.</p>
+          <p>Grab <b>NovaClient.exe</b> below (~131 MB) and run it. Windows may show a SmartScreen prompt because it's unsigned — choose <i>More info → Run anyway</i>.</p>
         </div>
         <div class="step reveal" data-n="02">
           <div class="num">STEP 02</div>
@@ -254,11 +254,11 @@
             Hashes change with every release, so check the current download below before you trust it.
           </p>
           <p class="vt-hash" title="SHA-256 of NovaClient.zip">
-            NovaClient.zip SHA-256<br>
-            37A1BBFEC14D55FAD43318BF8512B6F5937F05510D64D31455F9157A3C1A3FDB
+            NovaClient.exe SHA-256<br>
+            EC81F95BBF583988623DC1921CFA856805C3413AE86FED427774050AF945D129
           </p>
           <p style="margin-top:14px">
-            <a href="https://www.virustotal.com/gui/search/37A1BBFEC14D55FAD43318BF8512B6F5937F05510D64D31455F9157A3C1A3FDB" target="_blank" rel="noopener noreferrer">Look this hash up on VirusTotal →</a>
+            <a href="https://www.virustotal.com/gui/search/EC81F95BBF583988623DC1921CFA856805C3413AE86FED427774050AF945D129" target="_blank" rel="noopener noreferrer">Look this hash up on VirusTotal →</a>
           </p>
         </div>
       </div>
@@ -269,10 +269,10 @@
         <h3 id="download-title">Ready when you are 🌸</h3>
         <p>One zip for the launcher, one jar if you just want the mod. Your worlds, your mods, your HUD — blooming.</p>
         <div class="dl-row">
-          <a class="btn" href="downloads/NovaClient.zip" download>⤓&nbsp; Download NovaClient.zip</a>
+          <a class="btn" href="https://github.com/NovaClientMinecraft/NovaClient/releases/download/v1.0.0/NovaClient.exe" download>⤓&nbsp; Download NovaClient.zip</a>
           <a class="btn ghost" href="downloads/novaclient-0.1.0.jar" download>⤓&nbsp; Nova mod for 26.3 (.jar)</a>
         </div>
-        <p class="meta">Windows 10/11 · Launcher zip ~60 MB (extract, then run the exe) · Mod jar 296 KB for Fabric 26.3</p>
+        <p class="meta">Windows 10/11 · Launcher exe ~131 MB, single file · Mod jar 296 KB for Fabric 26.3</p>
       </div>
     </section>
 
@@ -285,7 +285,7 @@
           <p>Yes — the launcher and the mod are free. Download the zip, sign in with your own Microsoft account, and play. No accounts, no subscriptions.</p>
         </details>
         <details>
-          <summary>Why a .zip instead of a single .exe?</summary>
+          <summary>Why does the download come as one .exe file?</summary>
           <p>Newer unsigned single-file builds can trip antivirus software when they extract their runtime files, which made the app look broken. The zip contains the exe plus its runtime DLLs side by side — extract it anywhere and run <b>NovaClient.exe</b>, no extraction weirdness.</p>
         </details>
         <details>
