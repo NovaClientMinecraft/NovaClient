@@ -1,0 +1,5 @@
+# NovaClient.com — this is a public static download site. No admin areas exist.
+User-agent: *
+Allow: /
+
+Sitemap: https://novaclient.com/sitemap.xml

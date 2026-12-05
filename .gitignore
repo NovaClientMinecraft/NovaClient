@@ -1,0 +1,21 @@
+# Secrets & local config (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*secret*
+*credentials*
+
+# Dependencies & build output
+node_modules/
+dist/
+build/
+
+# Logs & OS/IDE noise
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

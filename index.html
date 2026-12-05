@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NovaClient — Sakura Minecraft Launcher &amp; 100+ Modules</title>
+<meta name="description" content="NovaClient is a free sakura-themed Minecraft launcher with 100+ modules, a visual HUD editor and modpack support. Download for Windows.">
+<link rel="canonical" href="https://novaclient.com/">
+<meta name="theme-color" content="#0b0d12">
+<!-- GitHub Pages cannot set response headers, so the CSP is also declared here as defence-in-depth (the _headers file covers Cloudflare/Netlify deploys). -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VGvWhtDqOW0huKXwn3V1jyRJbzag48+//sZdJUcwnno='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="NovaClient">
+<meta property="og:title" content="NovaClient — Your world, in full bloom">
+<meta property="og:description" content="Free sakura-themed Minecraft launcher: 100+ modules, visual HUD editor, modpacks and a Frost-style in-game menu.">
+<meta property="og:url" content="https://novaclient.com/">
+<meta property="og:image" content="https://novaclient.com/assets/home.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="NovaClient — Your world, in full bloom">
+<meta name="twitter:description" content="Free sakura-themed Minecraft launcher with 100+ modules, a visual HUD editor and modpack support.">
+<meta name="twitter:image" content="https://novaclient.com/assets/home.png">
+<link rel="icon" href="assets/nova.ico">
+<link rel="stylesheet" href="assets/css/styles.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://novaclient.com/#website",
+      "url": "https://novaclient.com/",
+      "name": "NovaClient",
+      "description": "Free sakura-themed Minecraft launcher with 100+ modules, a visual HUD editor and modpack support.",
+      "publisher": { "@id": "https://novaclient.com/#org" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://novaclient.com/#org",
+      "name": "NovaClient",
+      "url": "https://novaclient.com/",
+      "logo": "https://novaclient.com/assets/nova.png"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "NovaClient Launcher",
+      "url": "https://novaclient.com/",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Windows 10, Windows 11",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "downloadUrl": "https://novaclient.com/downloads/NovaClient.zip",
+      "publisher": { "@id": "https://novaclient.com/#org" }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is NovaClient free?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes — the launcher and the mod are free. Download the zip, sign in with your own Microsoft account, and play." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which Minecraft versions are supported?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Fabric installations on Minecraft 26.3 and 1.21.1, including modpacks for those versions. The standalone mod jar targets Fabric 26.3." }
+        },
+        {
+          "@type": "Question",
+          "name": "Is NovaClient cheating?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. Every module is client-side and visual or quality-of-life only: HUD readouts, menus, timers and cosmetic options. Nothing sends packets or changes reach, damage or other players." }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+<canvas id="petals" aria-hidden="true"></canvas>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#" aria-label="NovaClient home">
+      <img src="assets/nova.png" alt="" width="34" height="34">
+      NovaClient
+      <span class="badge">SAKURA</span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="#features">Features</a>
+      <a href="#gallery">Screenshots</a>
+      <a href="#modules">Modules</a>
+      <a href="#install">Install</a>
+      <a class="btn small" href="downloads/NovaClient.zip" download>Download</a>
+    </nav>
+  </div>
+</header>
+
+<div class="above">
+<main id="main" tabindex="-1">
+  <div class="hero">
+    <div class="wrap">
+      <div class="eyebrow">A little bloom. A new adventure.</div>
+      <h1>NOVA</h1>
+      <div class="client-line">C L I E N T</div>
+      <h2>Your world, <span class="pink">in full bloom.</span></h2>
+      <p class="lead">
+        A sakura-themed Minecraft launcher with 100+ modules, a visual HUD editor,
+        one-click modpacks and a Frost-style in-game menu — all client-side, all yours.
+      </p>
+      <div class="actions">
+        <a class="btn" href="downloads/NovaClient.zip" download>⤓&nbsp; Download for Windows (.zip)</a>
+        <a class="btn ghost" href="downloads/novaclient-0.1.0.jar" download>Just the 26.3 mod (.jar)</a>
+      </div>
+      <p class="fineprint">Extract the zip anywhere, then run `NovaClient.exe` · Windows 10/11 · Java bundled in</p>
+
+      <div class="shot-wrap" id="shotWrap">
+        <div class="chip c1"><b>100+</b> modules</div>
+        <div class="chip c2">Press <b>Right Shift</b> in-game</div>
+        <div class="shot" id="heroShot">
+          <img src="assets/home.png" alt="NovaClient launcher home screen with the sakura tree" width="1280" height="800" fetchpriority="high">
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track" id="marqueeTrack"></div>
+  </div>
+
+  <div class="wrap">
+    <div class="stats reveal">
+      <div class="stat"><b><span data-count="100">0</span>+</b><span>modules &amp; HUD widgets</span></div>
+      <div class="stat"><b>26.3<span style="color:var(--muted);font-size:1.1rem"> + 1.21.1</span></b><span>Minecraft versions supported</span></div>
+      <div class="stat"><b><span data-count="1">0</span> zip</b><span>download, extract, play</span></div>
+    </div>
+
+    <section id="features" aria-labelledby="features-title">
+      <h2 class="sec-title reveal" id="features-title">Everything in <span class="pink">bloom</span></h2>
+      <p class="sec-sub reveal">One launcher for your worlds, your mods and your HUD — with a cherry tree that grows while you play.</p>
+      <div class="bento">
+        <div class="card wide reveal">
+          <div class="icon" aria-hidden="true">✿</div>
+          <h3>100+ modules, zero fakes</h3>
+          <p>Combat analytics with combo &amp; reach tracking, keystrokes, armor HUD with <b>exact durability</b>, TNT timer, waypoints, minimap, stopwatch, totem pops, tick graph and more. Every module does what it says — no placebo toggles.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon" aria-hidden="true">✥</div>
+          <h3>Visual HUD editor</h3>
+          <p>Press <kbd>H</kbd> in-game, drag elements anywhere, scroll or <kbd>+</kbd>/<kbd>-</kbd> to resize, <kbd>R</kbd> to reset — and <kbd>Ctrl</kbd>+<kbd>X</kbd> turns the selected element off.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon" aria-hidden="true">▦</div>
+          <h3>Frost-style menu, made pink</h3>
+          <p><kbd>Right Shift</kbd> opens the card-grid menu with category pills, live search and wheel scrolling.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon" aria-hidden="true">Aa</div>
+          <h3>Font Changer</h3>
+          <p>Restyle all Nova HUD and menu text — <b>Patrick Hand</b> is bundled, alongside Atkinson Hyperlegible and vanilla.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon" aria-hidden="true">♥</div>
+          <h3>Health Alert</h3>
+          <p>Set a heart threshold; below it you get a pulsing warning that scans your inventory and recommends the most efficient heal — potion vs. gapple logic included.</p>
+        </div>
+        <div class="card wide reveal">
+          <div class="icon" aria-hidden="true">⬇</div>
+          <h3>Mods &amp; modpacks, handled</h3>
+          <p>Browse Modrinth, install full modpacks, import your existing mods (incompatible ones auto-update to matching builds), and missing hard dependencies like Fabric API install themselves. New Fabric worlds get the Nova mod bundled automatically.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon" aria-hidden="true">♪</div>
+          <h3>Media Player</h3>
+          <p>Now-playing overlay from Windows media sessions — <kbd>PgUp</kbd> / <kbd>PgDn</kbd> skip tracks in Spotify and YouTube Music without leaving the game.</p>
+        </div>
+        <div class="card reveal">
+          <div class="icon" aria-hidden="true">✧</div>
+          <h3>Little animations everywhere</h3>
+          <p>Slide-in menus, cherry glow ripples on every click, a HUD that fades in as you load a world, and combo pips that pulse while you fight.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" aria-labelledby="gallery-title">
+      <h2 class="sec-title reveal" id="gallery-title">Take the <span class="pink">tour</span></h2>
+      <p class="sec-sub reveal">Real screens from the launcher — same pink, same sakura.</p>
+      <div class="gal-tabs reveal" id="galTabs" role="tablist" aria-label="Launcher screenshots">
+        <button class="gal-tab active" role="tab" aria-selected="true" data-img="assets/home.png" data-cap="<b>Home</b> — your world, in full bloom">Home</button>
+        <button class="gal-tab" role="tab" aria-selected="false" data-img="assets/installations.png" data-cap="<b>Installations</b> — every version &amp; loader in one place">Installations</button>
+        <button class="gal-tab" role="tab" aria-selected="false" data-img="assets/mods.png" data-cap="<b>Mods</b> — browse, install and import, dependencies included">Mods</button>
+        <button class="gal-tab" role="tab" aria-selected="false" data-img="assets/modpacks.png" data-cap="<b>Modpacks</b> — one-click packs with automatic Nova mod setup">Modpacks</button>
+        <button class="gal-tab" role="tab" aria-selected="false" data-img="assets/nova-page.png" data-cap="<b>Nova Mods</b> — the full module library, synced with the in-game mod">Nova Mods</button>
+        <button class="gal-tab" role="tab" aria-selected="false" data-img="assets/lab.png" data-cap="<b>Nova Lab</b> — aim, CPS and timing drills that never leave your PC">Nova Lab</button>
+        <button class="gal-tab" role="tab" aria-selected="false" data-img="assets/account.png" data-cap="<b>Account</b> — Microsoft sign-in, tokens sealed with Windows DPAPI (details blurred)">Account</button>
+        <button class="gal-tab" role="tab" aria-selected="false" data-img="assets/settings.png" data-cap="<b>Settings</b> — RAM, Java, appearance and more">Settings</button>
+      </div>
+      <div class="gal-frame reveal">
+        <img id="galImg" src="assets/home.png" alt="NovaClient launcher screenshot" width="1280" height="800" loading="lazy" decoding="async">
+      </div>
+      <p class="gal-cap reveal" id="galCap"><b>Home</b> — your world, in full bloom</p>
+    </section>
+
+    <section id="modules" aria-labelledby="modules-title">
+      <h2 class="sec-title reveal" id="modules-title">Try the <span class="pink">module menu</span></h2>
+      <p class="sec-sub reveal">A little taste of the in-game Modules tab — filter it, search it, toggle cards. The real one lives in-game: press <b>Right Shift</b>.</p>
+      <div class="explorer reveal">
+        <div class="exp-bar">
+          <div class="pills" id="expPills" role="group" aria-label="Filter modules by category"></div>
+          <div class="exp-search">
+            <label class="sr-only" for="expSearch">Search modules</label>
+            <input id="expSearch" type="search" placeholder="Search modules…" autocomplete="off" maxlength="60">
+          </div>
+        </div>
+        <div class="exp-grid" id="expGrid"></div>
+        <p class="exp-note">Live preview — in the real menu you also get settings pages, the HUD editor and your saved config.</p>
+      </div>
+    </section>
+
+    <section id="install" aria-labelledby="install-title">
+      <h2 class="sec-title reveal" id="install-title">Up and playing in a <span class="pink">minute</span></h2>
+      <p class="sec-sub reveal">No installer, no modpack wrangling. Just three steps.</p>
+      <div class="steps">
+        <div class="step reveal" data-n="01">
+          <div class="num">STEP 01</div>
+          <h3>Download &amp; extract</h3>
+          <p>Grab <b>NovaClient.zip</b> below (~60 MB), extract it anywhere, and run <b>NovaClient.exe</b> inside. Windows may show a SmartScreen prompt because it's unsigned — choose <i>More info → Run anyway</i>.</p>
+        </div>
+        <div class="step reveal" data-n="02">
+          <div class="num">STEP 02</div>
+          <h3>Sign in</h3>
+          <p>Open it and sign in with your Microsoft account. Your token never leaves your PC and is sealed with Windows DPAPI.</p>
+        </div>
+        <div class="step reveal" data-n="03">
+          <div class="num">STEP 03</div>
+          <h3>Create &amp; play</h3>
+          <p>Create an installation (Fabric 26.3 or 1.21.1) and hit play — the Nova mod installs itself. <b>Right Shift</b> opens the menu, <b>H</b> opens the HUD editor.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="safety" aria-labelledby="safety-title">
+      <h2 class="sec-title reveal" id="safety-title">Scanned <span class="pink">clean</span></h2>
+      <p class="sec-sub reveal">Don't take our word for it — check the hashes yourself.</p>
+      <div class="vt-card reveal">
+        <div class="vt-score" role="img" aria-label="VirusTotal result: 0 of 35 security vendors flagged the file as malicious">
+          <div><b>0<span style="font-size:1.1rem;color:var(--muted)">/35</span></b><span>DETECTIONS</span></div>
+        </div>
+        <div>
+          <h3>No security vendors flagged this file as malicious</h3>
+          <p>
+            The previous NovaClient build was scanned on VirusTotal: <b>0 of 35</b> vendors reported a detection — every engine
+            (Microsoft, Malwarebytes, Avira, CrowdStrike, Kaspersky-class static engines and more) came back <b>Undetected</b>.
+            Hashes change with every release, so check the current download below before you trust it.
+          </p>
+          <p class="vt-hash" title="SHA-256 of NovaClient.zip">
+            NovaClient.zip SHA-256<br>
+            37A1BBFEC14D55FAD43318BF8512B6F5937F05510D64D31455F9157A3C1A3FDB
+          </p>
+          <p style="margin-top:14px">
+            <a href="https://www.virustotal.com/gui/search/37A1BBFEC14D55FAD43318BF8512B6F5937F05510D64D31455F9157A3C1A3FDB" target="_blank" rel="noopener noreferrer">Look this hash up on VirusTotal →</a>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section id="download" aria-labelledby="download-title">
+      <div class="download-card reveal">
+        <h3 id="download-title">Ready when you are 🌸</h3>
+        <p>One zip for the launcher, one jar if you just want the mod. Your worlds, your mods, your HUD — blooming.</p>
+        <div class="dl-row">
+          <a class="btn" href="downloads/NovaClient.zip" download>⤓&nbsp; Download NovaClient.zip</a>
+          <a class="btn ghost" href="downloads/novaclient-0.1.0.jar" download>⤓&nbsp; Nova mod for 26.3 (.jar)</a>
+        </div>
+        <p class="meta">Windows 10/11 · Launcher zip ~60 MB (extract, then run the exe) · Mod jar 296 KB for Fabric 26.3</p>
+      </div>
+    </section>
+
+    <section id="faq" aria-labelledby="faq-title">
+      <h2 class="sec-title reveal" id="faq-title">Questions, <span class="pink">answered</span></h2>
+      <p class="sec-sub reveal">The stuff friends usually ask first.</p>
+      <div class="faq reveal">
+        <details>
+          <summary>Is NovaClient free?</summary>
+          <p>Yes — the launcher and the mod are free. Download the zip, sign in with your own Microsoft account, and play. No accounts, no subscriptions.</p>
+        </details>
+        <details>
+          <summary>Why a .zip instead of a single .exe?</summary>
+          <p>Newer unsigned single-file builds can trip antivirus software when they extract their runtime files, which made the app look broken. The zip contains the exe plus its runtime DLLs side by side — extract it anywhere and run <b>NovaClient.exe</b>, no extraction weirdness.</p>
+        </details>
+        <details>
+          <summary>Does it work on Mac or Linux?</summary>
+          <p>The launcher is a Windows app today. The in-game mod itself is just a Fabric jar, so the 26.3 jar download above works anywhere Fabric does.</p>
+        </details>
+        <details>
+          <summary>Why does Windows warn me when I run it?</summary>
+          <p>The exe isn't code-signed (signing certificates are expensive), so SmartScreen flags any small-developer app. Click <i>More info → Run anyway</i>. You can also verify the SHA-256 hash in the “Scanned clean” section above before running anything.</p>
+        </details>
+        <details>
+          <summary>Which Minecraft versions are supported?</summary>
+          <p>Fabric installations on 1.21.1 and 26.3, including modpacks for those versions. The standalone mod jar on this page targets Fabric 26.3 — drop it straight into a mods folder.</p>
+        </details>
+        <details>
+          <summary>Is it cheating? Will I get banned?</summary>
+          <p>No. Every module is client-side and visual/quality-of-life only: HUD readouts, menus, timers and cosmetic options. Nothing sends packets, changes reach, or touches other players. If a server forbids client mods entirely, that's on its rules — but Nova never gives gameplay advantages.</p>
+        </details>
+        <details>
+          <summary>I already have mods/modpacks. Can I keep them?</summary>
+          <p>Yes — Mods → Import mods copies compatible jars in and auto-updates incompatible ones to builds matching your installation, dependencies included.</p>
+        </details>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <span><b style="color:var(--text)">NovaClient</b> · NovaClient.com</span>
+    <span class="spacer"></span>
+    <a href="privacy.html">Privacy</a>
+    <a href="terms.html">Terms</a>
+    <a href="mailto:security@novaclient.com">security@novaclient.com</a>
+    <span class="pookie">ILY POOKIE!</span>
+    <span>Not affiliated with Mojang or Microsoft.</span>
+    <span>© <span id="year">2026</span> NovaClient</span>
+  </div>
+</footer>
+</div>
+
+<button id="chatFab" aria-label="Open NovaClient help chat" aria-expanded="false" aria-controls="chatPanel" type="button">?</button>
+<div id="chatPanel" role="dialog" aria-label="NovaClient help chat" aria-hidden="true">
+  <div class="chat-head">
+    <span class="dot" aria-hidden="true"></span>
+    <span>Nova Assistant</span>
+    <button id="chatClose" type="button" aria-label="Close chat">×</button>
+  </div>
+  <div id="chatLog" aria-live="polite"></div>
+  <div class="chat-chips">
+    <button type="button" data-q="How do I install NovaClient?">How do I install?</button>
+    <button type="button" data-q="Is it a virus?">Is it safe?</button>
+    <button type="button" data-q="What are the in-game controls?">Controls</button>
+    <button type="button" data-q="How do I change fonts, I want Patrick Hand">Fonts</button>
+  </div>
+  <form id="chatForm">
+    <label class="sr-only" for="chatInput">Ask about NovaClient</label>
+    <input id="chatInput" type="text" maxlength="200" placeholder="Ask about downloads, modules, controls…" autocomplete="off">
+    <button type="submit">Send</button>
+  </form>
+</div>
+
+<div id="toast" role="status">Download started — <b id="toastName">NovaClient.zip</b> is on its way 🌸</div>
+
+<script src="assets/js/main.js" defer></script>
+<script src="assets/js/chat.js" defer></script>
+</body>
+</html>
