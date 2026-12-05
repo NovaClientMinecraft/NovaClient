@@ -29,7 +29,7 @@ It won't verify until step 4's DNS exists — that's expected.
 
 ## 4. Claim novaclient.js.org (the PR)
 
-1. Go to <https://github.com/jsono/js.org>, Fork it (top-right).
+1. Go to <https://github.com/js-org/js.org>, Fork it (top-right).
 2. Open `cnames_active.js` in your fork, find the alphabetical spot for `novaclient`
    (look for entries starting with "nova…"), and add exactly this line:
 
@@ -38,7 +38,7 @@ It won't verify until step 4's DNS exists — that's expected.
    ```
 
    (Replace `YOUR-USERNAME` with your GitHub username. Keep the trailing comma and the file's formatting.)
-3. Commit to your fork, then open a Pull Request against `jsono/js.org` (`master`).
+3. Commit to your fork, then open a Pull Request against `js-org/js.org` (`master`).
    Suggested PR title: `Add novaclient.js.org`
    Suggested body: "NovaClient — a free Minecraft launcher. Site: username.github.io/novaclient-site, custom domain set. Thanks!"
 4. Wait for a maintainer to merge (usually 1–3 days). They may ask questions on the PR — answer them; it's mostly anti-spam checks.
