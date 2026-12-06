@@ -1,1 +1,1 @@
-{ "version": "1.0.0", "exeUrl": "https://github.com/NovaClientMinecraft/NovaClient/releases/download/V1.0.0/NovaClient.exe", "sha256": "77852344CB05C65C5D841911E27AA555C669565D43817B23E55E37168662CB52", "force": false, "warnSeconds": 20, "notes": "" }
+{ "version": "1.2.0", "exeUrl": "https://github.com/NovaClientMinecraft/NovaClient/releases/download/V1.2.0/NovaClient.exe", "sha256": "B12E0027C8B5A0878F40B9CAB93B9E1F2F8AB3B6E848FFE003D59E5E4CDC00CE", "force": false, "warnSeconds": 20, "notes": "Launch beacon + auto-open NovaServer" }
