@@ -346,3 +346,9 @@
   .doc p,.doc li{color:var(--muted)}
   .doc ul{margin:6px 0 6px 22px}
   .doc .updated{color:var(--muted);font-size:.9rem}
+
+/* Utility classes kept out of inline styles so the CSP stays strict. */
+.stat-note { color: var(--muted); font-size: 1.1rem; }
+.text-body { color: var(--text); }
+.mt-14 { margin-top: 14px; }
+.mt-34 { margin-top: 34px; }
