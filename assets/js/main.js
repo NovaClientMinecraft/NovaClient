@@ -198,7 +198,7 @@
         if (hidden) s.setAttribute("aria-hidden", "true");
         return s;
       }
-      card.appendChild(field("gic", m[2], true));
+      card.appendChild(field("gic", m[2], false));
       card.appendChild(field("mn", m[0], false));
       card.appendChild(field("mc", m[1], false));
       card.appendChild(field("st", on ? "ON" : "OFF", false));
