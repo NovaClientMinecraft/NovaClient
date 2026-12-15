@@ -1,5 +1,5 @@
-# NovaClient.com — this is a public static download site. No admin areas exist.
+# Nova Client — public static download site. No admin areas exist.
 User-agent: *
 Allow: /
 
-Sitemap: https://novaclient.js.org/sitemap.xml
+Sitemap: https://novaclientminecraft.github.io/NovaClient/sitemap.xml
