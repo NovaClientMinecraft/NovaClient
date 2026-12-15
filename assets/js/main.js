@@ -190,7 +190,7 @@
       card.type = "button";
       card.className = "mod-card" + (on ? " on" : "");
       card.setAttribute("aria-pressed", on ? "true" : "false");
-      card.setAttribute("aria-label", m[0] + " module preview toggle, currently " + (on ? "on" : "off"));
+      card.setAttribute("aria-label", m[0] + " " + m[1].toUpperCase() + " " + (on ? "ON" : "OFF") + ", module preview toggle");
       function field(cls, text, hidden){
         var s = document.createElement("span");
         s.className = cls;
