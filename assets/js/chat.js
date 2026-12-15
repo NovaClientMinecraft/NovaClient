@@ -82,6 +82,7 @@
   function setOpen(open) {
     panel.classList.toggle("open", open);
     panel.setAttribute("aria-hidden", open ? "false" : "true");
+  panel.inert = !open;
     fab.setAttribute("aria-expanded", open ? "true" : "false");
     if (open) {
       greet();
