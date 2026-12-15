@@ -7,7 +7,7 @@ Everything is served as static files behind HTTPS with strict security headers.
 ## Project overview
 
 - **Purpose:** let anyone download the current NovaClient launcher (`.zip`) and the
-  standalone Fabric 26.3 mod jar (`novaclient-0.1.0.jar`), and learn what NovaClient does.
+  standalone Fabric 26.3 mod jar (`novaclient-V1.2.4.jar`), and learn what NovaClient does.
 - **Stack:** semantic HTML5 + a single shared stylesheet + two small vanilla-JS files.
   Zero runtime dependencies, zero build step, zero third-party scripts.
 - **Privacy posture:** the site collects nothing. The help chat is a local rule-based
