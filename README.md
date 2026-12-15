@@ -42,8 +42,8 @@ website/
 │   ├── nova.png            Logo
 │   └── nova.ico            Favicon
 └── downloads/
-    ├── NovaClient.zip      Launcher distribution (exe + runtime DLLs; extract & run)
-    └── novaclient-0.1.0.jar  Standalone Fabric 26.3 mod
+    ├── NovaClient-V<version>.exe  Launcher (single file, versioned; release asset)
+    └── novaclient-V<version>.jar  Standalone Fabric 26.3 mod
 ```
 
 Request flow at runtime: browser → CDN/host (TLS) → static files. No API, no server code,
@@ -134,11 +134,12 @@ add_header Cross-Origin-Resource-Policy "same-origin" always;
 ## Updating releases
 
 1. Publish the launcher (`NovaClient-portable` in the main repo) and build the mod jar.
-2. Copy the new folder-build output over `downloads/` (exe + DLLs → re-zip as
-   `NovaClient.zip`) and the new jar over `downloads/novaclient-0.1.0.jar`.
+2. Upload the single-file exe to the GitHub Release as
+   `NovaClient-V<version>.exe`, and copy the new jar to
+   `downloads/novaclient-V<version>.jar` (remove the previous jar).
 3. Compute the new SHA-256 hashes (`Get-FileHash … -Algorithm SHA256`) and update the
    “Scanned clean” section + VirusTotal search link in `index.html`.
-4. Re-upload current `NovaClient.zip` to VirusTotal so the published hash has a fresh scan.
+4. Upload the new exe to VirusTotal so the published hash has a fresh scan.
 5. Redeploy (re-upload the folder / push). Bump `lastmod` in `sitemap.xml`.
 
 ## Security model (summary)

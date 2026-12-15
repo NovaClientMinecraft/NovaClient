@@ -54,4 +54,4 @@ It won't verify until step 4's DNS exists — that's expected.
 
 Edit files in `C:\NovaHQ\NovaClient\website\` first (that's the source of truth),
 then copy changed files into this folder and push. For launcher updates, replace
-`downloads/NovaClient.zip` (+ jar) here the same way, and update the hashes on the page.
+`downloads/novaclient-V<version>.jar` (+ the versioned release exe) here the same way, and update the hashes on the page.
