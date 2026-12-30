@@ -12,7 +12,7 @@
   if (!fab || !panel || !log || !form || !input) return;
 
   var RULES = [
-    { k: ["virus", "safe", "malware", "scan", "trojan", "scam"], a: "You can find the SHA-256 for NovaClient-V1.4.0.exe in Verify your download. The launcher is unsigned. Compare your file with the GitHub release before running it." },
+    { k: ["virus", "safe", "malware", "scan", "trojan", "scam"], a: "You can find the SHA-256 for NovaClient-V1.4.1.exe in Verify your download. The launcher is unsigned. Compare your file with the GitHub release before running it." },
     { k: ["download", "install", "setup", "get the launcher"], a: "Scroll to the download section (or the top button), grab NovaClient.exe, and run it. It's a single self-contained build — no Java setup needed. Then sign in with Microsoft and create an installation." },
     { k: ["jar", "mod only", "mods folder", "fabric 26.3 jar"], a: "Use the \"Nova mod for 26.3 (.jar)\" button near the download section. Drop novaclient-V1.3.9.jar straight into a Fabric 26.3 mods folder (requires Fabric API). Both the launcher and the mod are free." },
     { k: ["version", "26.3", "1.21", "minecraft version", "support"], a: "NovaClient supports Fabric installations on Minecraft 26.3 and 1.21.1, including modpacks for those versions. The standalone mod jar on this page targets Fabric 26.3." },
