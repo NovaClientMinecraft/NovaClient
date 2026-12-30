@@ -1,1 +1,8 @@
-{ "version": "1.2.4", "exeUrl": "https://github.com/NovaClientMinecraft/NovaClient/releases/download/V1.2.4/NovaClient-V1.2.4.exe", "sha256": "CAEB1B00CC3708E94E7BA3380B729B7AB07418C7298EDE52058D41DC5C65F164", "force": false, "warnSeconds": 20, "notes": "Home playtime display and week/day formatting; includes 1.2.3 cheat removal, search bar and UI polish" }
+{
+  "version": "1.4.0",
+  "exeUrl": "https://github.com/NovaClientMinecraft/NovaClient/releases/download/V1.4.0/NovaClient-V1.4.0.exe",
+  "sha256": "1815DF0C382EFB4E061DCB61119A2B10A248EF7B26D6DB21FBA2F5470DDC131E",
+  "force": false,
+  "warnSeconds": 20,
+  "notes": "Apricot Spring now follows you across all eight tabs. Choose it in Settings. Includes clearer controls in small windows and Nova mod 1.3.9 for Fabric 1.21.1 and 26.3."
+}

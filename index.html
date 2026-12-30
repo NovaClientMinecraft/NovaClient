@@ -8,7 +8,7 @@
 <link rel="canonical" href="https://novaclientminecraft.github.io/NovaClient/">
 <meta name="theme-color" content="#0b0d12">
 <!-- GitHub Pages cannot set response headers, so the CSP is also declared here as defence-in-depth (the _headers file covers Cloudflare/Netlify deploys). -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-VGvWhtDqOW0huKXwn3V1jyRJbzag48+//sZdJUcwnno='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-eEDiGpWPBx+HRBerW3MqCzku6v5xdCPnhumxYKLOYOI='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NovaClient">
 <meta property="og:title" content="NovaClient — Your world, in full bloom">
@@ -47,7 +47,7 @@
       "applicationCategory": "GameApplication",
       "operatingSystem": "Windows 10, Windows 11",
       "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-      "downloadUrl": "https://github.com/NovaClientMinecraft/NovaClient/releases/download/V1.2.4/NovaClient-V1.2.4.exe",
+      "downloadUrl": "https://github.com/NovaClientMinecraft/NovaClient/releases/download/V1.4.0/NovaClient-V1.4.0.exe",
       "publisher": { "@id": "https://novaclientminecraft.github.io/NovaClient/#org" }
     },
     {
@@ -56,7 +56,7 @@
         {
           "@type": "Question",
           "name": "Is NovaClient free?",
-          "acceptedAnswer": { "@type": "Answer", "text": "Yes — the launcher and the mod are free. Download the zip, sign in with your own Microsoft account, and play." }
+          "acceptedAnswer": { "@type": "Answer", "text": "Yes — the launcher and the mod are free. Download the launcher, sign in with your own Microsoft account, and play." }
         },
         {
           "@type": "Question",
@@ -91,7 +91,7 @@
       <a href="#gallery">Screenshots</a>
       <a href="#modules">Modules</a>
       <a href="#install">Install</a>
-      <a class="btn small" href="https://github.com/NovaClientMinecraft/NovaClient/releases/download/V1.2.4/NovaClient-V1.2.4.exe" download>Download</a>
+      <a class="btn small" href="https://github.com/NovaClientMinecraft/NovaClient/releases/download/V1.4.0/NovaClient-V1.4.0.exe" download>Download</a>
     </nav>
   </div>
 </header>
@@ -109,8 +109,8 @@
         one-click modpacks and a Frost-style in-game menu — all client-side, all yours.
       </p>
       <div class="actions">
-        <a class="btn" href="https://github.com/NovaClientMinecraft/NovaClient/releases/download/V1.2.4/NovaClient-V1.2.4.exe" download>⤓&nbsp; Download for Windows</a>
-        <a class="btn ghost" href="downloads/novaclient-V1.2.4.jar" download>Just the 26.3 mod (.jar)</a>
+        <a class="btn" href="https://github.com/NovaClientMinecraft/NovaClient/releases/download/V1.4.0/NovaClient-V1.4.0.exe" download>⤓&nbsp; Download for Windows</a>
+        <a class="btn ghost" href="downloads/novaclient-V1.3.9.jar" download>Just the 26.3 mod (.jar)</a>
       </div>
       <p class="fineprint">Single file — download and run · Windows 10/11 · Java bundled in</p>
 
@@ -224,7 +224,7 @@
         <div class="step reveal" data-n="01">
           <div class="num">STEP 01</div>
           <h3>Download &amp; extract</h3>
-          <p>Grab <b>NovaClient.exe</b> below (~131 MB) and run it. Windows may show a SmartScreen prompt because it's unsigned — choose <i>More info → Run anyway</i>.</p>
+          <p>Download <b>NovaClient-V1.4.0.exe</b> (181 MB) for Windows x64. Check the file against the SHA-256 below before opening it.</p>
         </div>
         <div class="step reveal" data-n="02">
           <div class="num">STEP 02</div>
@@ -240,25 +240,24 @@
     </section>
 
     <section id="safety" aria-labelledby="safety-title">
-      <h2 class="sec-title reveal" id="safety-title">Scanned <span class="pink">clean</span></h2>
-      <p class="sec-sub reveal">Don't take our word for it — check the hashes yourself.</p>
+      <h2 class="sec-title reveal" id="safety-title">Verify your <span class="pink">download</span></h2>
+      <p class="sec-sub reveal">Nova Client 1.4.0 for Windows x64</p>
       <div class="vt-card reveal">
-        <div class="vt-score" role="img" aria-label="VirusTotal result: 0 of 35 security vendors flagged the file as malicious">
-          <div><b>0<span class="stat-note">/35</span></b><span>DETECTIONS</span></div>
+        <div class="vt-score" aria-hidden="true">
+          <div><b>1.4</b><span>WINDOWS</span></div>
         </div>
         <div>
-          <h3>No security vendors flagged this file as malicious</h3>
-          <p>
-            The previous NovaClient build was scanned on VirusTotal: <b>0 of 35</b> vendors reported a detection — every engine
-            (Microsoft, Malwarebytes, Avira, CrowdStrike, Kaspersky-class static engines and more) came back <b>Undetected</b>.
-            Hashes change with every release, so check the current download below before you trust it.
-          </p>
-          <p class="vt-hash" title="SHA-256 of NovaClient.exe">
-            NovaClient.exe SHA-256<br>
-            CAEB1B00CC3708E94E7BA3380B729B7AB07418C7298EDE52058D41DC5C65F164
+          <h3>Check the launcher file</h3>
+          <p>In the download folder, open PowerShell and run <code>Get-FileHash .\NovaClient-V1.4.0.exe</code>.
+            Compare the result with the value below and the digest on the
+            <a href="https://github.com/NovaClientMinecraft/NovaClient/releases/tag/V1.4.0">GitHub release</a>.
+            If the values differ, leave the file closed.</p>
+          <p class="vt-hash" title="SHA-256 of NovaClient-V1.4.0.exe">
+            NovaClient-V1.4.0.exe SHA-256<br>
+            1815DF0C382EFB4E061DCB61119A2B10A248EF7B26D6DB21FBA2F5470DDC131E
           </p>
           <p class="mt-14">
-            <a href="https://www.virustotal.com/gui/search/CAEB1B00CC3708E94E7BA3380B729B7AB07418C7298EDE52058D41DC5C65F164" target="_blank" rel="noopener noreferrer">Look this hash up on VirusTotal →</a>
+            <a href="https://www.virustotal.com/gui/search/1815DF0C382EFB4E061DCB61119A2B10A248EF7B26D6DB21FBA2F5470DDC131E" target="_blank" rel="noopener noreferrer">Look this hash up on VirusTotal →</a>
           </p>
         </div>
       </div>
@@ -269,10 +268,10 @@
         <h3 id="download-title">Ready when you are 🌸</h3>
         <p>One exe for the launcher, one jar if you just want the mod. Your worlds, your mods, your HUD — blooming.</p>
         <div class="dl-row">
-          <a class="btn" href="https://github.com/NovaClientMinecraft/NovaClient/releases/download/V1.2.4/NovaClient-V1.2.4.exe" download>⤓&nbsp; Download NovaClient.exe</a>
-          <a class="btn ghost" href="downloads/novaclient-V1.2.4.jar" download>⤓&nbsp; Nova mod for 26.3 (.jar)</a>
+          <a class="btn" href="https://github.com/NovaClientMinecraft/NovaClient/releases/download/V1.4.0/NovaClient-V1.4.0.exe" download>⤓&nbsp; Download NovaClient-V1.4.0.exe</a>
+          <a class="btn ghost" href="downloads/novaclient-V1.3.9.jar" download>⤓&nbsp; Nova mod for 26.3 (.jar)</a>
         </div>
-        <p class="meta">Windows 10/11 · Launcher exe ~132 MB, single file · Mod jar 507 KB for Fabric 26.3</p>
+        <p class="meta">Windows 10/11 · Launcher exe 181 MB, single file · Mod jar 11.2 MB for Fabric 26.3</p>
       </div>
     </section>
 
@@ -282,7 +281,7 @@
       <div class="faq reveal">
         <details>
           <summary>Is NovaClient free?</summary>
-          <p>Yes — the launcher and the mod are free. Download the zip, sign in with your own Microsoft account, and play. No accounts, no subscriptions.</p>
+          <p>Yes — the launcher and the mod are free. Download the launcher, sign in with your own Microsoft account, and play. No accounts, no subscriptions.</p>
         </details>
         <details>
           <summary>Why does the download come as one .exe file?</summary>
@@ -294,7 +293,7 @@
         </details>
         <details>
           <summary>Why does Windows warn me when I run it?</summary>
-          <p>The exe isn't code-signed (signing certificates are expensive), so SmartScreen flags any small-developer app. Click <i>More info → Run anyway</i>. You can also verify the SHA-256 hash in the “Scanned clean” section above before running anything.</p>
+          <p>Windows may show a SmartScreen warning because this launcher is unsigned. Check the source and the SHA-256 under Verify your download before opening the file.</p>
         </details>
         <details>
           <summary>Which Minecraft versions are supported?</summary>
